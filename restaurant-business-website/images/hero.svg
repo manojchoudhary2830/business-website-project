@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#321b14"/>
+  <circle cx="1260" cy="220" r="230" fill="#9f2b18" opacity="0.55"/>
+  <circle cx="250" cy="720" r="260" fill="#f7b538" opacity="0.35"/>
+  <rect x="180" y="250" width="1240" height="360" rx="45" fill="#fff8ef" opacity="0.08"/>
+  <text x="50%" y="49%" text-anchor="middle" font-family="Arial" font-size="92" font-weight="700" fill="#fff8ef">Raj Darbar</text>
+  <text x="50%" y="58%" text-anchor="middle" font-family="Arial" font-size="34" fill="#f7b538">Restaurant & Family Dining</text>
+</svg>
